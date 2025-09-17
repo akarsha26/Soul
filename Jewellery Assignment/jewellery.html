@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jewellery - SoulSpark</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2>SoulSpark</h2>
+            </div>
+            
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="index.html" class="nav-link">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="about.html" class="nav-link">About Us</a>
+                </li>
+                <li class="nav-item jewellery-dropdown">
+                    <a href="jewellery.html" class="nav-link active">Jewellery <i class="fas fa-chevron-down"></i></a>
+                    <div class="dropdown-menu jewellery-menu">
+                        <a href="jewellery.html#rings" class="dropdown-item">
+                            <i class="fas fa-ring"></i>
+                            Rings
+                        </a>
+                        <a href="jewellery.html#necklaces" class="dropdown-item">
+                            <i class="fas fa-gem"></i>
+                            Necklaces & Pendants
+                        </a>
+                        <a href="jewellery.html#earrings" class="dropdown-item">
+                            <i class="fas fa-circle"></i>
+                            Earrings
+                        </a>
+                        <a href="jewellery.html#bracelets" class="dropdown-item">
+                            <i class="fas fa-circle-notch"></i>
+                            Bracelets & Bangles
+                        </a>
+                        <a href="jewellery.html#anklets" class="dropdown-item">
+                            <i class="fas fa-circle"></i>
+                            Anklets & Toe Rings
+                        </a>
+                        <a href="jewellery.html#collections" class="dropdown-item">
+                            <i class="fas fa-layer-group"></i>
+                            Collections
+                        </a>
+                    </div>
+                </li>
+                <li class="nav-item genz-dropdown">
+                    <a href="genz.html" class="nav-link">Gen-Z Collection <i class="fas fa-chevron-down"></i></a>
+                    <div class="dropdown-menu genz-menu">
+                        <a href="genz.html#men" class="dropdown-item">
+                            <i class="fas fa-male"></i>
+                            Men
+                        </a>
+                        <a href="genz.html#women" class="dropdown-item">
+                            <i class="fas fa-female"></i>
+                            Women
+                        </a>
+                        <a href="genz.html#kids" class="dropdown-item">
+                            <i class="fas fa-child"></i>
+                            Kids
+                        </a>
+                    </div>
+                </li>
+                <li class="nav-item">
+                    <a href="contact.html" class="nav-link">Contact Us</a>
+                </li>
+            </ul>
+            
+            <div class="nav-actions">
+                <div class="nav-icons">
+                    <a href="search.html" class="nav-icon" title="Search">
+                        <i class="fas fa-search"></i>
+                    </a>
+                    <a href="wishlist.html" class="nav-icon" title="Wishlist">
+                        <i class="fas fa-heart"></i>
+                    </a>
+                    <a href="cart.html" class="nav-icon" title="Cart">
+                        <i class="fas fa-shopping-cart"></i>
+                    </a>
+                </div>
+                
+                <div class="nav-user">
+                    <div class="user-dropdown">
+                        <button class="user-btn">
+                            <i class="fas fa-user"></i>
+                            <span>Account</span>
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="dropdown-menu">
+                            <a href="signin.html" class="dropdown-item">
+                                <i class="fas fa-sign-in-alt"></i>
+                                Sign In
+                            </a>
+                            <a href="signup.html" class="dropdown-item">
+                                <i class="fas fa-user-plus"></i>
+                                Sign Up
+                            </a>
+                            <a href="profile.html" class="dropdown-item">
+                                <i class="fas fa-user-circle"></i>
+                                Profile
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Jewellery Page Hero -->
+    <section class="jewellery-hero">
+        <div class="container">
+            <div class="jewellery-hero-content">
+                <h1>Our Jewellery Collections</h1>
+                <p>Discover timeless pieces crafted with passion and precision, designed to celebrate life's most precious moments.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Jewellery Categories Grid -->
+    <section class="jewellery-categories-section">
+        <div class="container">
+            <div class="categories-grid">
+                <a href="rings.html" class="category-card" id="rings">
+                    <div class="category-image">
+                        <img src="images for jewellery/rings.jpg" alt="Rings Collection">
+                        <div class="category-overlay">
+                            <h3>Rings</h3>
+                            <p>Perfect for engagements & anniversaries</p>
+                        </div>
+                    </div>
+                </a>
+
+                <div class="category-card" id="necklaces">
+                    <div class="category-image">
+                        <img src="images for jewellery/necklace.jpg" alt="Necklaces & Pendants Collection">
+                        <div class="category-overlay">
+                            <h3>Necklaces & Pendants</h3>
+                            <p>Ideal for weddings & festive occasions</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="category-card" id="earrings">
+                    <div class="category-image">
+                        <img src="images for jewellery/Earrings.jpg" alt="Earrings Collection">
+                        <div class="category-overlay">
+                            <h3>Earrings</h3>
+                            <p>Everyday sparkle with timeless charm</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="category-card" id="bracelets">
+                    <div class="category-image">
+                        <img src="images for jewellery/bracelets.jpg" alt="Bracelets & Bangles Collection">
+                        <div class="category-overlay">
+                            <h3>Bracelets & Bangles</h3>
+                            <p>Celebrate friendship & special bonds</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="category-card" id="anklets">
+                    <div class="category-image">
+                        <img src="images for jewellery/anklets.jpg" alt="Anklets & Toe Rings Collection">
+                        <div class="category-overlay">
+                            <h3>Anklets & Toe Rings</h3>
+                            <p>Tradition with a modern twist</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="category-card" id="collections">
+                    <div class="category-image">
+                        <img src="images for jewellery/collections.jpg" alt="Limited Collections">
+                        <div class="category-overlay">
+                            <h3>Limited Collections</h3>
+                            <p>Exclusive designs for unforgettable moments</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>SoulSpark</h3>
+                    <p>Creating timeless jewellery that celebrates life's precious moments with elegance and craftsmanship.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-pinterest"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="jewellery.html">Jewellery</a></li>
+                        <li><a href="#occasion">Occasion</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Customer Service</h4>
+                    <ul class="footer-links">
+                        <li><a href="#shipping">Shipping Info</a></li>
+                        <li><a href="#returns">Returns & Exchanges</a></li>
+                        <li><a href="#care">Jewellery Care</a></li>
+                        <li><a href="#size">Size Guide</a></li>
+                        <li><a href="#faq">FAQ</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <div class="contact-info">
+                        <p><i class="fas fa-phone"></i> +91-9123456789</p>
+                        <p><i class="fas fa-envelope"></i> contact@silverspark.com</p>
+                        <p><i class="fas fa-map-marker-alt"></i> 123 Jewelry Street, Luxury District</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 SoulSpark. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

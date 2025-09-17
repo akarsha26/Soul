@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wishlist - SoulSpark</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="index.html">
+                    <i class="fas fa-gem"></i>
+                    <span>SoulSpark</span>
+                </a>
+            </div>
+            
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="index.html" class="nav-link">Home</a>
+                </li>
+                <li class="nav-item dropdown">
+                    <a href="jewellery.html" class="nav-link">Jewellery <i class="fas fa-chevron-down"></i></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="rings.html">Rings</a></li>
+                        <li><a href="necklaces.html">Necklaces & Pendants</a></li>
+                        <li><a href="earrings.html">Earrings</a></li>
+                        <li><a href="bracelets.html">Bracelets & Bangles</a></li>
+                        <li><a href="anklets.html">Anklets & Toe Rings</a></li>
+                        <li><a href="collections.html">Collections</a></li>
+                    </ul>
+                </li>
+                <li class="nav-item dropdown">
+                    <a href="genz.html" class="nav-link">Gen-Z Collection <i class="fas fa-chevron-down"></i></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="genz.html#men">Men</a></li>
+                        <li><a href="genz.html#women">Women</a></li>
+                        <li><a href="genz.html#kids">Kids</a></li>
+                    </ul>
+                </li>
+                <li class="nav-item">
+                    <a href="contact.html" class="nav-link">Contact Us</a>
+                </li>
+                <li class="nav-item dropdown">
+                    <a href="#" class="nav-link">Account <i class="fas fa-chevron-down"></i></a>
+                    <ul class="dropdown-menu" style="position: absolute; top: 100%; right: 0; background: white; border-radius: 10px; box-shadow: 0 4px 20px rgba(0,0,0,0.1); padding: 10px 0; min-width: 180px; opacity: 0; visibility: hidden; transform: translateY(-10px); transition: all 0.3s ease; z-index: 1001; list-style: none;">
+                        <li style="margin: 0;"><a href="signin.html" style="display: block; padding: 12px 20px; text-decoration: none; color: #333; transition: all 0.3s ease;" onmouseover="this.style.background='#f5f5f5'; this.style.color='#603b74';" onmouseout="this.style.background=''; this.style.color='#333';">Sign In</a></li>
+                        <li style="margin: 0;"><a href="signup.html" style="display: block; padding: 12px 20px; text-decoration: none; color: #333; transition: all 0.3s ease;" onmouseover="this.style.background='#f5f5f5'; this.style.color='#603b74';" onmouseout="this.style.background=''; this.style.color='#333';">Sign Up</a></li>
+                        <li style="margin: 0;"><a href="profile.html" style="display: block; padding: 12px 20px; text-decoration: none; color: #333; transition: all 0.3s ease;" onmouseover="this.style.background='#f5f5f5'; this.style.color='#603b74';" onmouseout="this.style.background=''; this.style.color='#333';">Profile</a></li>
+                    </ul>
+                </li>
+            </ul>
+            
+            <div class="nav-icons">
+                <a href="search.html" class="nav-icon" title="Search">
+                    <i class="fas fa-search"></i>
+                </a>
+                <a href="wishlist.html" class="nav-icon active" title="Wishlist">
+                    <i class="fas fa-heart"></i>
+                </a>
+                <a href="cart.html" class="nav-icon" title="Cart">
+                    <i class="fas fa-shopping-cart"></i>
+                </a>
+            </div>
+            
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Wishlist Hero Section -->
+    <section class="wishlist-hero">
+        <div class="container">
+            <div class="wishlist-hero-content">
+                <div class="wishlist-hero-icon">
+                    <i class="fas fa-heart"></i>
+                </div>
+                <h1>Your Heart's Collection</h1>
+                <p>Jewellery pieces that captured your soul</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Wishlist Content -->
+    <section class="wishlist-section">
+        <div class="container">
+            <!-- Wishlist Items -->
+            <div class="wishlist-items-section" id="wishlistItemsSection" style="display: none;">
+                <div class="wishlist-header">
+                    <h2>Saved Items</h2>
+                    <span class="wishlist-count" id="wishlistCount">0 items</span>
+                </div>
+                
+                <div class="wishlist-items" id="wishlistItems">
+                    <!-- Wishlist items will be dynamically added here -->
+                </div>
+                
+                <!-- Wishlist Actions -->
+                <div class="wishlist-actions">
+                    <button class="action-btn secondary" id="clearWishlistBtn">
+                        <i class="fas fa-trash"></i>
+                        Clear All
+                    </button>
+                    <button class="action-btn primary" id="addAllToCartBtn">
+                        <i class="fas fa-shopping-cart"></i>
+                        Add All to Cart
+                    </button>
+                </div>
+            </div>
+            
+            <!-- Empty Wishlist -->
+            <div class="empty-wishlist-section" id="emptyWishlist">
+                <div class="empty-wishlist-content">
+                    <div class="empty-wishlist-animation">
+                        <div class="heart-icon">
+                            <i class="fas fa-heart"></i>
+                        </div>
+                        <div class="floating-elements">
+                            <i class="fas fa-heart"></i>
+                            <i class="fas fa-heart"></i>
+                            <i class="fas fa-heart"></i>
+                        </div>
+                    </div>
+                </div>
+                <h2>Your heart is waiting to be filled</h2>
+                <p>Start exploring our collection and save the pieces that speak to your soul</p>
+                <div class="empty-cart-actions">
+                    <a href="index.html" class="btn-primary">
+                        <i class="fas fa-sparkles"></i>
+                        Explore Collection
+                    </a>
+                    <a href="jewellery.html" class="btn-secondary">
+                        <i class="fas fa-th-large"></i>
+                        Browse Categories
+                    </a>
+                </div>
+                
+                <!-- Wishlist Benefits -->
+                <div class="wishlist-benefits">
+                    <h3>Why create a wishlist?</h3>
+                    <div class="benefits-grid">
+                        <div class="benefit">
+                            <i class="fas fa-bookmark"></i>
+                            <h4>Save for Later</h4>
+                            <p>Keep track of pieces you love</p>
+                        </div>
+                        <div class="benefit">
+                            <i class="fas fa-bell"></i>
+                            <h4>Price Alerts</h4>
+                            <p>Get notified of price changes</p>
+                        </div>
+                        <div class="benefit">
+                            <i class="fas fa-share"></i>
+                            <h4>Share with Loved Ones</h4>
+                            <p>Let others know what you want</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>SoulSpark</h3>
+                    <p>Creating timeless jewellery that celebrates life's precious moments with elegance and craftsmanship.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-pinterest"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="index.html#jewellery">Jewellery</a></li>
+                        <li><a href="#occasion">Occasion</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Customer Service</h4>
+                    <ul class="footer-links">
+                        <li><a href="#shipping">Shipping Info</a></li>
+                        <li><a href="#returns">Returns & Exchanges</a></li>
+                        <li><a href="#care">Jewellery Care</a></li>
+                        <li><a href="#size">Size Guide</a></li>
+                        <li><a href="#faq">FAQ</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <div class="contact-info">
+                        <p><i class="fas fa-phone"></i> +1 (555) 123-4567</p>
+                        <p><i class="fas fa-envelope"></i> info@soulspark.com</p>
+                        <p><i class="fas fa-map-marker-alt"></i> 123 Jewelry Street, Luxury District</p>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 SoulSpark. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="api.js"></script>
+    <script src="auth-fallback.js"></script>
+    <script src="script.js"></script>
+    <script src="auth.js"></script>
+    <script>
+        // Navigation functionality
+        const hamburger = document.querySelector('.hamburger');
+        const navMenu = document.querySelector('.nav-menu');
+
+        hamburger.addEventListener('click', () => {
+            hamburger.classList.toggle('active');
+            navMenu.classList.toggle('active');
+        });
+
+        // Close mobile menu when clicking on a link
+        document.querySelectorAll('.nav-link').forEach(n => n.addEventListener('click', () => {
+            hamburger.classList.remove('active');
+            navMenu.classList.remove('active');
+        }));
+
+        // Dropdown functionality
+        document.querySelectorAll('.dropdown').forEach(dropdown => {
+            const dropdownToggle = dropdown.querySelector('.nav-link');
+            const dropdownMenu = dropdown.querySelector('.dropdown-menu');
+
+            console.log('Found dropdown:', dropdown, 'Toggle:', dropdownToggle, 'Menu:', dropdownMenu);
+
+            dropdownToggle.addEventListener('click', (e) => {
+                e.preventDefault();
+                dropdown.classList.toggle('active');
+                console.log('Dropdown clicked, active class:', dropdown.classList.contains('active'));
+            });
+
+            // Close dropdown when clicking outside
+            document.addEventListener('click', (e) => {
+                if (!dropdown.contains(e.target)) {
+                    dropdown.classList.remove('active');
+                }
+            });
+        });
+
+        // Wishlist functionality
+        class WishlistManager {
+            constructor() {
+                this.wishlist = [];
+                this.init();
+            }
+
+            init() {
+                this.loadWishlist();
+                this.displayWishlist();
+                this.setupEventListeners();
+            }
+
+            loadWishlist() {
+                if (authManager.currentUser) {
+                    // Clear guest wishlist when user is logged in
+                    localStorage.removeItem('soulspark_wishlist_guest');
+                    
+                    try {
+                        this.wishlist = authManager.getWishlist();
+                    } catch (error) {
+                        console.log('API wishlist failed, using user-specific localStorage');
+                        const userId = authManager.currentUser._id || authManager.currentUser.id;
+                        this.wishlist = JSON.parse(localStorage.getItem(`soulspark_wishlist_${userId}`) || '[]');
+                    }
+                } else {
+                    this.wishlist = JSON.parse(localStorage.getItem('soulspark_wishlist_guest') || '[]');
+                }
+                
+                // Remove duplicates based on productName
+                this.removeDuplicates();
+            }
+
+            removeDuplicates() {
+                const seen = new Set();
+                this.wishlist = this.wishlist.filter(item => {
+                    if (seen.has(item.productName)) {
+                        return false; // Remove duplicate
+                    }
+                    seen.add(item.productName);
+                    return true; // Keep first occurrence
+                });
+            }
+
+            addToWishlist(productName, productImage) {
+                const existingItem = this.wishlist.find(item => item.productName === productName);
+                
+                if (!existingItem) {
+                    const wishlistItem = {
+                        id: Date.now(),
+                        productName: productName,
+                        productImage: productImage,
+                        addedDate: new Date().toISOString()
+                    };
+                    
+                    this.wishlist.push(wishlistItem);
+                    this.saveWishlist();
+                    this.displayWishlist();
+                }
+            }
+
+            removeFromWishlist(itemId) {
+                this.wishlist = this.wishlist.filter(item => item.id !== itemId);
+                this.saveWishlist();
+                this.displayWishlist();
+            }
+
+            clearWishlist() {
+                this.wishlist = [];
+                this.saveWishlist();
+                this.displayWishlist();
+            }
+
+            saveWishlist() {
+                if (authManager.currentUser) {
+                    // Save to user-specific localStorage
+                    const userId = authManager.currentUser._id || authManager.currentUser.id;
+                    localStorage.setItem(`soulspark_wishlist_${userId}`, JSON.stringify(this.wishlist));
+                } else {
+                    localStorage.setItem('soulspark_wishlist_guest', JSON.stringify(this.wishlist));
+                }
+            }
+
+            displayWishlist() {
+                const wishlistItemsSection = document.getElementById('wishlistItemsSection');
+                const emptyWishlist = document.getElementById('emptyWishlist');
+                const wishlistCount = document.getElementById('wishlistCount');
+                const wishlistItems = document.getElementById('wishlistItems');
+
+                if (this.wishlist.length === 0) {
+                    wishlistItemsSection.style.display = 'none';
+                    emptyWishlist.style.display = 'block';
+                } else {
+                    wishlistItemsSection.style.display = 'block';
+                    emptyWishlist.style.display = 'none';
+                    
+                    wishlistCount.textContent = `${this.wishlist.length} item${this.wishlist.length > 1 ? 's' : ''}`;
+                    
+                    wishlistItems.innerHTML = '';
+                    this.wishlist.forEach(item => {
+                        const wishlistItem = this.createWishlistItem(item);
+                        wishlistItems.appendChild(wishlistItem);
+                    });
+                }
+            }
+
+            createWishlistItem(item) {
+                const wishlistItem = document.createElement('div');
+                wishlistItem.className = 'wishlist-item';
+                wishlistItem.innerHTML = `
+                    <div class="item-image">
+                        <img src="${item.productImage}" alt="${item.productName}">
+                        <div class="item-overlay">
+                            <button class="quick-view-btn" onclick="wishlistManager.quickView('${item.productName}')">
+                                <i class="fas fa-eye"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="item-details">
+                        <h3 class="item-name">${item.productName}</h3>
+                        <p class="item-date">Added ${this.getTimeAgo(new Date(item.addedDate))}</p>
+                        <div class="item-actions">
+                            <button class="action-btn primary" onclick="wishlistManager.addToCart('${item.productName}', '${item.productImage}')">
+                                <i class="fas fa-shopping-cart"></i>
+                                Add to Cart
+                            </button>
+                            <button class="action-btn danger" onclick="wishlistManager.removeFromWishlist(${item.id})">
+                                <i class="fas fa-heart-broken"></i>
+                                Remove
+                            </button>
+                        </div>
+                    </div>
+                `;
+                return wishlistItem;
+            }
+
+            addToCart(productName, productImage) {
+                if (window.cartManager) {
+                    const price = Math.floor(Math.random() * 5000) + 1000; // Random price
+                    cartManager.addToCart(productName, productImage, price, 1);
+                    alert('Added to cart successfully!');
+                } else {
+                    alert('Cart functionality not available. Please go to homepage to add items to cart.');
+                }
+            }
+
+            quickView(productName) {
+                alert(`Quick view for ${productName} - This will show product details in a modal.`);
+            }
+
+            getTimeAgo(date) {
+                const now = new Date();
+                const diffInSeconds = Math.floor((now - date) / 1000);
+                
+                if (diffInSeconds < 60) {
+                    return 'just now';
+                } else if (diffInSeconds < 3600) {
+                    const minutes = Math.floor(diffInSeconds / 60);
+                    return `${minutes} minute${minutes > 1 ? 's' : ''} ago`;
+                } else if (diffInSeconds < 86400) {
+                    const hours = Math.floor(diffInSeconds / 3600);
+                    return `${hours} hour${hours > 1 ? 's' : ''} ago`;
+                } else {
+                    const days = Math.floor(diffInSeconds / 86400);
+                    return `${days} day${days > 1 ? 's' : ''} ago`;
+                }
+            }
+
+            setupEventListeners() {
+                document.getElementById('clearWishlistBtn').addEventListener('click', () => {
+                    if (confirm('Are you sure you want to clear your entire wishlist?')) {
+                        this.clearWishlist();
+                    }
+                });
+
+                document.getElementById('addAllToCartBtn').addEventListener('click', () => {
+                    if (this.wishlist.length === 0) {
+                        alert('Your wishlist is empty!');
+                        return;
+                    }
+                    
+                    if (window.cartManager) {
+                        this.wishlist.forEach(item => {
+                            const price = Math.floor(Math.random() * 5000) + 1000;
+                            cartManager.addToCart(item.productName, item.productImage, price, 1);
+                        });
+                        alert('All items added to cart successfully!');
+                    } else {
+                        alert('Cart functionality not available. Please go to homepage to add items to cart.');
+                    }
+                });
+            }
+        }
+
+        // Clear all wishlist and cart data function
+        function clearAllWishlistData() {
+            // Clear all possible wishlist localStorage keys
+            localStorage.removeItem('soulspark_wishlist_guest');
+            localStorage.removeItem('soulspark_cart_guest');
+            
+            // Clear user-specific wishlist and cart data for all possible user IDs
+            const keys = Object.keys(localStorage);
+            keys.forEach(key => {
+                if (key.startsWith('soulspark_wishlist_') || key.startsWith('soulspark_cart_')) {
+                    localStorage.removeItem(key);
+                }
+            });
+            
+            console.log('All wishlist and cart data cleared');
+        }
+
+        // Initialize wishlist when page loads
+        document.addEventListener('DOMContentLoaded', function() {
+            // Clear old wishlist data on page load (for testing)
+            clearAllWishlistData();
+            
+            window.wishlistManager = new WishlistManager();
+        });
+    </script>
+</body>
+</html>
+

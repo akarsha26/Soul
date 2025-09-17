@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SoulSpark - Crafted for You</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2>SoulSpark</h2>
+            </div>
+            
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="#home" class="nav-link active">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="about.html" class="nav-link">About Us</a>
+                </li>
+                <li class="nav-item jewellery-dropdown">
+                    <a href="jewellery.html" class="nav-link">Jewellery <i class="fas fa-chevron-down"></i></a>
+                    <div class="dropdown-menu jewellery-menu">
+                        <a href="#rings" class="dropdown-item">
+                            <i class="fas fa-ring"></i>
+                            Rings
+                        </a>
+                        <a href="#necklaces" class="dropdown-item">
+                            <i class="fas fa-gem"></i>
+                            Necklaces & Pendants
+                        </a>
+                        <a href="#earrings" class="dropdown-item">
+                            <i class="fas fa-circle"></i>
+                            Earrings
+                        </a>
+                        <a href="#bracelets" class="dropdown-item">
+                            <i class="fas fa-circle-notch"></i>
+                            Bracelets & Bangles
+                        </a>
+                        <a href="#anklets" class="dropdown-item">
+                            <i class="fas fa-circle"></i>
+                            Anklets & Toe Rings
+                        </a>
+                        <a href="#collections" class="dropdown-item">
+                            <i class="fas fa-layer-group"></i>
+                            Collections
+                        </a>
+                    </div>
+                </li>
+                <li class="nav-item genz-dropdown">
+                    <a href="genz.html" class="nav-link">Gen-Z Collection <i class="fas fa-chevron-down"></i></a>
+                    <div class="dropdown-menu genz-menu">
+                        <a href="genz.html#men" class="dropdown-item">
+                            <i class="fas fa-male"></i>
+                            Men
+                        </a>
+                        <a href="genz.html#women" class="dropdown-item">
+                            <i class="fas fa-female"></i>
+                            Women
+                        </a>
+                        <a href="genz.html#kids" class="dropdown-item">
+                            <i class="fas fa-child"></i>
+                            Kids
+                        </a>
+                    </div>
+                </li>
+                <li class="nav-item">
+                    <a href="contact.html" class="nav-link">Contact Us</a>
+                </li>
+            </ul>
+            
+            <div class="nav-actions">
+                <div class="nav-icons">
+                    <a href="search.html" class="nav-icon" title="Search">
+                        <i class="fas fa-search"></i>
+                    </a>
+                    <a href="wishlist.html" class="nav-icon" title="Wishlist">
+                        <i class="fas fa-heart"></i>
+                    </a>
+                    <a href="cart.html" class="nav-icon" title="Cart">
+                        <i class="fas fa-shopping-cart"></i>
+                    </a>
+                </div>
+                
+                <div class="nav-user">
+                    <div class="user-dropdown">
+                        <button class="user-btn">
+                            <i class="fas fa-user"></i>
+                            <span>Account</span>
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="dropdown-menu">
+                            <a href="signin.html" class="dropdown-item">
+                                <i class="fas fa-sign-in-alt"></i>
+                                Sign In
+                            </a>
+                            <a href="signup.html" class="dropdown-item">
+                                <i class="fas fa-user-plus"></i>
+                                Sign Up
+                            </a>
+                            <a href="profile.html" class="dropdown-item">
+                                <i class="fas fa-user-circle"></i>
+                                Profile
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <h1 class="hero-title">Crafted for You</h1>
+                <p class="hero-subtitle">Discover our exquisite collection of handcrafted jewellery that celebrates your unique style and precious moments</p>
+                <div class="hero-buttons">
+                    <button class="cta-button primary">Explore Collection</button>
+                    <button class="cta-button secondary">View Gallery</button>
+                </div>
+            </div>
+            <div class="hero-images">
+                <div class="floating-image image-1">
+                    <img src="Couple.jpg" alt="Couple with Jewellery">
+                </div>
+                <div class="floating-image image-2">
+                    <img src="Home.jpg" alt="Jewellery Collection">
+                </div>
+                <div class="floating-image image-3">
+                    <img src="last.jpg" alt="Elegant Jewellery">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Highlights Section -->
+    <section class="highlights">
+        <div class="container">
+            <div class="section-header">
+                <h2>Our Speciality</h2>
+                <p>Discover what makes our jewellery truly exceptional</p>
+            </div>
+            
+            <div class="highlights-cards">
+                <div class="highlight-card">
+                    <div class="highlight-icon">
+                        <i class="fas fa-gem"></i>
+                    </div>
+                    <h3>Handcrafted Designs</h3>
+                    <p>Each piece is meticulously crafted by skilled artisans, ensuring unique and timeless designs that tell your story.</p>
+                </div>
+                
+                <div class="highlight-card">
+                    <div class="highlight-icon">
+                        <i class="fas fa-certificate"></i>
+                    </div>
+                    <h3>Certified Quality</h3>
+                    <p>Our jewellery comes with authentic certification, guaranteeing the finest materials and exceptional craftsmanship.</p>
+                </div>
+                
+                <div class="highlight-card">
+                    <div class="highlight-icon">
+                        <i class="fas fa-palette"></i>
+                    </div>
+                    <h3>Custom Orders</h3>
+                    <p>Create your dream piece with our bespoke jewellery service, tailored to your personal style and preferences.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Our Promises Section -->
+    <section class="our-promises-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Our Promises</h2>
+                <p>Experience the difference with our commitment to quality, service, and your satisfaction</p>
+            </div>
+            
+            <div class="promises-grid">
+                <div class="promise-item">
+                    <div class="promise-circle">
+                        <i class="fas fa-gem"></i>
+                    </div>
+                    <h3>Certified Natural Diamonds</h3>
+                </div>
+
+                <div class="promise-item">
+                    <div class="promise-circle">
+                        <i class="fas fa-store"></i>
+                    </div>
+                    <h3>Lifetime Exchange in 200+ Stores</h3>
+                </div>
+
+                <div class="promise-item">
+                    <div class="promise-circle">
+                        <i class="fas fa-gift"></i>
+                    </div>
+                    <h3>30 Days Return</h3>
+                </div>
+
+                <div class="promise-item">
+                    <div class="promise-circle">
+                        <i class="fas fa-truck"></i>
+                    </div>
+                    <h3>Free Shipping</h3>
+                </div>
+
+                <div class="promise-item">
+                    <div class="promise-circle">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>1 Year Warranty</h3>
+                </div>
+
+                <div class="promise-item">
+                    <div class="promise-circle">
+                        <i class="fas fa-certificate"></i>
+                    </div>
+                    <h3>BIS Hallmarked</h3>
+                </div>
+
+                <div class="promise-item">
+                    <div class="promise-circle">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <h3>Trusted by Buyers</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Product Grid Section -->
+    <section id="jewellery" class="product-grid-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Our Collection</h2>
+                <p>Discover our exquisite range of handcrafted jewellery pieces</p>
+            </div>
+            
+            <div class="product-grid">
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="images for home page/rings.jpg" alt="Elegant Ring Collection">
+                        <div class="product-overlay">
+                            <button class="view-details-btn">View Details</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Elegant Ring Collection</h3>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="images for home page/Saphire Pendent.jpg" alt="Blue Sapphire Pendant">
+                        <div class="product-overlay">
+                            <button class="view-details-btn">View Details</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Blue Sapphire Pendant</h3>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="images for home page/diamond stud earrings.jpg" alt="Pearls Chain">
+                        <div class="product-overlay">
+                            <button class="view-details-btn">View Details</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Charming Studs</h3>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="images for home page/Bracelete.jpg" alt="Charming Silver Bracelet">
+                        <div class="product-overlay">
+                            <button class="view-details-btn">View Details</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Stunning Silver Bracelet</h3>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="images for home page/classic silver ring.jpg" alt="Chain">
+                        <div class="product-overlay">
+                            <button class="view-details-btn">View Details</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Elegant Silver Chain</h3>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="images for home page/ruby soliatre ring.jpg" alt="Stunning Ruby Solitaire">
+                        <div class="product-overlay">
+                            <button class="view-details-btn">View Details</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Stunning Ruby Solitaire</h3>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?w=400&h=400&fit=crop&crop=center&auto=format&q=80" alt="Diamond Earrings">
+                        <div class="product-overlay">
+                            <button class="view-details-btn">View Details</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Pearl Set</h3>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="images for home page/Classics.jpg" alt="Classics">
+                        <div class="product-overlay">
+                            <button class="view-details-btn">View Details</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Classics</h3>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>SoulSpark</h3>
+                    <p>Creating timeless jewellery that celebrates life's precious moments with elegance and craftsmanship.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-pinterest"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="index.html#jewellery">Jewellery</a></li>
+                        <li><a href="#occasion">Occasion</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Customer Service</h4>
+                    <ul class="footer-links">
+                        <li><a href="#shipping">Shipping Info</a></li>
+                        <li><a href="#returns">Returns & Exchanges</a></li>
+                        <li><a href="#care">Jewellery Care</a></li>
+                        <li><a href="#size">Size Guide</a></li>
+                        <li><a href="#faq">FAQ</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <div class="contact-info">
+                        <p><i class="fas fa-phone"></i> +1 (555) 123-4567</p>
+                        <p><i class="fas fa-envelope"></i> info@soulspark.com</p>
+                        <p><i class="fas fa-map-marker-alt"></i> 123 Jewelry Street, Luxury District</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 SoulSpark. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="api.js"></script>
+    <script src="auth-fallback.js"></script>
+    <script src="script.js"></script>
+    <script src="auth.js"></script>
+    <script>
+        // Product interaction functionality
+        document.addEventListener('DOMContentLoaded', function() {
+            const viewDetailsBtns = document.querySelectorAll('.view-details-btn');
+            
+            viewDetailsBtns.forEach(btn => {
+                btn.addEventListener('click', function() {
+                    const productCard = this.closest('.product-card');
+                    const productName = productCard.querySelector('.product-name').textContent;
+                    const productImage = productCard.querySelector('img').src;
+                    
+                    // Check if user is logged in
+                    if (!authManager.currentUser) {
+                        alert('Please sign in to view product details and add items to your wishlist.');
+                        return;
+                    }
+                    
+                    // Show product options
+                    const action = confirm(`Product: ${productName}\n\nClick OK to add to wishlist, or Cancel to place an order.`);
+                    
+                    if (action) {
+                        // Add to wishlist
+                        try {
+                            authManager.addToWishlist(productName, productImage);
+                            alert('Added to wishlist successfully!');
+                            // Trigger a custom event to update profile if it's open
+                            window.dispatchEvent(new CustomEvent('activityUpdated'));
+                        } catch (error) {
+                            alert(error.message);
+                        }
+                    } else {
+                        // Add to cart
+                        const quantity = prompt('Enter quantity (default: 1):', '1');
+                        const qty = parseInt(quantity) || 1;
+                        const price = Math.floor(Math.random() * 5000) + 1000; // Random price between 1000-6000
+                        
+                        if (window.cartManager) {
+                            cartManager.addToCart(productName, productImage, price, qty);
+                            alert(`Added to cart successfully!\nProduct: ${productName}\nQuantity: ${qty}\nPrice: ₹${price}`);
+                        } else {
+                            // Fallback to order if cart not available
+                            try {
+                                authManager.addOrder(productName, price, qty);
+                                alert(`Order placed successfully!\nProduct: ${productName}\nQuantity: ${qty}\nPrice: ₹${price}`);
+                                window.dispatchEvent(new CustomEvent('activityUpdated'));
+                            } catch (error) {
+                                alert(error.message);
+                            }
+                        }
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>

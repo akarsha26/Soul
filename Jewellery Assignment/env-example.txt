@@ -1,0 +1,20 @@
+# Email Configuration
+EMAIL_USER=your-email@gmail.com
+EMAIL_PASS=your-app-password
+ADMIN_EMAIL=info@soulspark.com
+
+# Server Configuration
+PORT=3000
+
+# Instructions:
+# 1. Copy this file to .env
+# 2. Replace the email values with your actual Gmail credentials
+# 3. For Gmail, you need to use an "App Password" instead of your regular password
+# 4. To get an App Password:
+#    - Go to Google Account settings
+#    - Security > 2-Step Verification > App passwords
+#    - Generate a new app password for "Mail"
+#    - Use that password in EMAIL_PASS
+
+
+

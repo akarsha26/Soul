@@ -1,0 +1,648 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rings Collection - SoulSpark</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <script src="api.js"></script>
+    <script src="auth-fallback.js"></script>
+    <script src="auth.js"></script>
+    <script src="product-manager.js"></script>
+    <script src="cart-manager.js"></script>
+    <script src="wishlist-manager.js"></script>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="index.html">
+                    <i class="fas fa-gem"></i>
+                    <span>SoulSpark</span>
+                </a>
+            </div>
+            
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="index.html" class="nav-link">Home</a>
+                </li>
+                <li class="nav-item dropdown">
+                    <a href="jewellery.html" class="nav-link">Jewellery <i class="fas fa-chevron-down"></i></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="rings.html">Rings</a></li>
+                        <li><a href="necklaces.html">Necklaces & Pendants</a></li>
+                        <li><a href="earrings.html">Earrings</a></li>
+                        <li><a href="bracelets.html">Bracelets & Bangles</a></li>
+                        <li><a href="anklets.html">Anklets & Toe Rings</a></li>
+                        <li><a href="collections.html">Collections</a></li>
+                    </ul>
+                </li>
+                <li class="nav-item dropdown">
+                    <a href="genz.html" class="nav-link">Gen-Z Collection <i class="fas fa-chevron-down"></i></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="genz.html#men">Men</a></li>
+                        <li><a href="genz.html#women">Women</a></li>
+                        <li><a href="genz.html#kids">Kids</a></li>
+                    </ul>
+                </li>
+                <li class="nav-item">
+                    <a href="contact.html" class="nav-link">Contact Us</a>
+                </li>
+                <li class="nav-item dropdown">
+                    <a href="#" class="nav-link">Account <i class="fas fa-chevron-down"></i></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="signin.html">Sign In</a></li>
+                        <li><a href="signup.html">Sign Up</a></li>
+                        <li><a href="profile.html">Profile</a></li>
+                    </ul>
+                </li>
+            </ul>
+            
+            <div class="nav-icons">
+                <a href="search.html" class="nav-icon" title="Search">
+                    <i class="fas fa-search"></i>
+                </a>
+                <a href="wishlist.html" class="nav-icon" title="Wishlist">
+                    <i class="fas fa-heart"></i>
+                </a>
+                <a href="cart.html" class="nav-icon" title="Cart">
+                    <i class="fas fa-shopping-cart"></i>
+                </a>
+            </div>
+            
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section rings-hero">
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1>Exquisite Rings Collection</h1>
+                <p>Discover our handcrafted silver rings, each piece telling a unique story of elegance and craftsmanship</p>
+                <div class="hero-breadcrumb">
+                    <a href="index.html">Home</a>
+                    <span>/</span>
+                    <a href="jewellery.html">Jewellery</a>
+                    <span>/</span>
+                    <span>Rings</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Rings Collection -->
+    <section class="rings-collection">
+        <div class="container">
+            <div class="collection-header">
+                <h2>Our Rings Collection</h2>
+                <p>Handcrafted with love, designed for life's precious moments</p>
+            </div>
+            
+            <div class="rings-grid" id="ringsGrid">
+                <!-- Ring 1 -->
+                <div class="ring-card">
+                    <div class="ring-image">
+                        <img src="images for rings/rings (1).jpg" alt="Elegant Silver Solitaire Ring" loading="lazy">
+                        <div class="ring-overlay">
+                            <button class="quick-view-btn" onclick="quickView('ring1')">
+                                <i class="fas fa-eye"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="ring-info">
+                        <h3>Elegant Silver Solitaire</h3>
+                        <p class="ring-description">Beautiful silver ring with brilliant cut stone</p>
+                        <div class="ring-price">₹1,500</div>
+                        <div class="ring-actions">
+                            <button class="wishlist-btn" onclick="toggleWishlist('ring1')" title="Add to Wishlist">
+                                <i class="fas fa-heart"></i>
+                            </button>
+                            <button class="cart-btn" onclick="addToCart('ring1')" title="Add to Cart">
+                                <i class="fas fa-shopping-cart"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Ring 2 -->
+                <div class="ring-card">
+                    <div class="ring-image">
+                        <img src="images for rings/rings (2).jpg" alt="Classic Wedding Band" loading="lazy">
+                        <div class="ring-overlay">
+                            <button class="quick-view-btn" onclick="quickView('ring2')">
+                                <i class="fas fa-eye"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="ring-info">
+                        <h3>Classic Wedding Band</h3>
+                        <p class="ring-description">Timeless silver wedding band with elegant finish</p>
+                        <div class="ring-price">₹1,800</div>
+                        <div class="ring-actions">
+                            <button class="wishlist-btn" onclick="toggleWishlist('ring2')" title="Add to Wishlist">
+                                <i class="fas fa-heart"></i>
+                            </button>
+                            <button class="cart-btn" onclick="addToCart('ring2')" title="Add to Cart">
+                                <i class="fas fa-shopping-cart"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Ring 3 -->
+                <div class="ring-card">
+                    <div class="ring-image">
+                        <img src="images for rings/rings (3).jpg" alt="Modern Fashion Ring" loading="lazy">
+                        <div class="ring-overlay">
+                            <button class="quick-view-btn" onclick="quickView('ring3')">
+                                <i class="fas fa-eye"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="ring-info">
+                        <h3>Modern Fashion Ring</h3>
+                        <p class="ring-description">Contemporary silver ring with unique design</p>
+                        <div class="ring-price">₹1,200</div>
+                        <div class="ring-actions">
+                            <button class="wishlist-btn" onclick="toggleWishlist('ring3')" title="Add to Wishlist">
+                                <i class="fas fa-heart"></i>
+                            </button>
+                            <button class="cart-btn" onclick="addToCart('ring3')" title="Add to Cart">
+                                <i class="fas fa-shopping-cart"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Ring 4 -->
+                <div class="ring-card">
+                    <div class="ring-image">
+                        <img src="images for rings/rings (4).jpg" alt="Vintage Style Ring" loading="lazy">
+                        <div class="ring-overlay">
+                            <button class="quick-view-btn" onclick="quickView('ring4')">
+                                <i class="fas fa-eye"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="ring-info">
+                        <h3>Vintage Style Ring</h3>
+                        <p class="ring-description">Antique-inspired silver ring with intricate details</p>
+                        <div class="ring-price">₹1,950</div>
+                        <div class="ring-actions">
+                            <button class="wishlist-btn" onclick="toggleWishlist('ring4')" title="Add to Wishlist">
+                                <i class="fas fa-heart"></i>
+                            </button>
+                            <button class="cart-btn" onclick="addToCart('ring4')" title="Add to Cart">
+                                <i class="fas fa-shopping-cart"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Ring 5 -->
+                <div class="ring-card">
+                    <div class="ring-image">
+                        <img src="images for rings/rings (5).jpg" alt="Antique Style Ring" loading="lazy">
+                        <div class="ring-overlay">
+                            <button class="quick-view-btn" onclick="quickView('ring5')">
+                                <i class="fas fa-eye"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="ring-info">
+                        <h3>Antique Style Ring</h3>
+                        <p class="ring-description">Vintage-inspired silver ring with intricate filigree work</p>
+                        <div class="ring-price">₹1,650</div>
+                        <div class="ring-actions">
+                            <button class="wishlist-btn" onclick="toggleWishlist('ring5')" title="Add to Wishlist">
+                                <i class="fas fa-heart"></i>
+                            </button>
+                            <button class="cart-btn" onclick="addToCart('ring5')" title="Add to Cart">
+                                <i class="fas fa-shopping-cart"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Ring 6 -->
+                <div class="ring-card">
+                    <div class="ring-image">
+                        <img src="images for rings/rings (6).jpg" alt="Minimalist Band" loading="lazy">
+                        <div class="ring-overlay">
+                            <button class="quick-view-btn" onclick="quickView('ring6')">
+                                <i class="fas fa-eye"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="ring-info">
+                        <h3>Minimalist Band</h3>
+                        <p class="ring-description">Clean, simple silver design for everyday elegance</p>
+                        <div class="ring-price">₹1,100</div>
+                        <div class="ring-actions">
+                            <button class="wishlist-btn" onclick="toggleWishlist('ring6')" title="Add to Wishlist">
+                                <i class="fas fa-heart"></i>
+                            </button>
+                            <button class="cart-btn" onclick="addToCart('ring6')" title="Add to Cart">
+                                <i class="fas fa-shopping-cart"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Ring 7 -->
+                <div class="ring-card">
+                    <div class="ring-image">
+                        <img src="images for jewellery/Rings.jpg" alt="Eternity Band" loading="lazy">
+                        <div class="ring-overlay">
+                            <button class="quick-view-btn" onclick="quickView('ring7')">
+                                <i class="fas fa-eye"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="ring-info">
+                        <h3>Eternity Band</h3>
+                        <p class="ring-description">Symbol of eternal love with continuous diamond setting</p>
+                        <div class="ring-price">₹28,000</div>
+                        <div class="ring-actions">
+                            <button class="wishlist-btn" onclick="toggleWishlist('ring7')" title="Add to Wishlist">
+                                <i class="fas fa-heart"></i>
+                            </button>
+                            <button class="cart-btn" onclick="addToCart('ring7')" title="Add to Cart">
+                                <i class="fas fa-shopping-cart"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Ring 8 -->
+                <div class="ring-card">
+                    <div class="ring-image">
+                        <img src="images for jewellery/Rings.jpg" alt="Halo Diamond Ring" loading="lazy">
+                        <div class="ring-overlay">
+                            <button class="quick-view-btn" onclick="quickView('ring8')">
+                                <i class="fas fa-eye"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="ring-info">
+                        <h3>Halo Diamond Ring</h3>
+                        <p class="ring-description">Center diamond surrounded by smaller diamonds</p>
+                        <div class="ring-price">₹42,000</div>
+                        <div class="ring-actions">
+                            <button class="wishlist-btn" onclick="toggleWishlist('ring8')" title="Add to Wishlist">
+                                <i class="fas fa-heart"></i>
+                            </button>
+                            <button class="cart-btn" onclick="addToCart('ring8')" title="Add to Cart">
+                                <i class="fas fa-shopping-cart"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <div class="footer-logo">
+                    <i class="fas fa-gem"></i>
+                    <span>SoulSpark</span>
+                </div>
+                <p>Crafted for You - Handcrafted silver jewellery that tells your story</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-pinterest"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="jewellery.html">Jewellery</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Categories</h3>
+                <ul>
+                    <li><a href="rings.html">Rings</a></li>
+                    <li><a href="necklaces.html">Necklaces</a></li>
+                    <li><a href="earrings.html">Earrings</a></li>
+                    <li><a href="bracelets.html">Bracelets</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Customer Service</h3>
+                <ul>
+                    <li><a href="#">Size Guide</a></li>
+                    <li><a href="#">Care Instructions</a></li>
+                    <li><a href="#">Returns & Exchanges</a></li>
+                    <li><a href="#">Shipping Info</a></li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>&copy; 2024 SoulSpark. All rights reserved. | Crafted with ❤️ in India</p>
+        </div>
+    </footer>
+
+    <script>
+        // Navigation functionality
+        const hamburger = document.querySelector('.hamburger');
+        const navMenu = document.querySelector('.nav-menu');
+
+        hamburger.addEventListener('click', () => {
+            hamburger.classList.toggle('active');
+            navMenu.classList.toggle('active');
+        });
+
+        // Close mobile menu when clicking on a link
+        document.querySelectorAll('.nav-link').forEach(n => n.addEventListener('click', () => {
+            hamburger.classList.remove('active');
+            navMenu.classList.remove('active');
+        }));
+
+        // Wishlist functionality
+        async function toggleWishlist(ringId, productName = null, productImage = null) {
+            const btn = event.target.closest('.wishlist-btn');
+            const icon = btn.querySelector('i');
+            const card = btn.closest('.ring-card');
+            
+            // Get actual product ID from mapping
+            const actualProductId = productIdMapping[ringId];
+            if (!actualProductId) {
+                console.error('No product ID mapping found for:', ringId);
+                showNotification('Product not found', 'error');
+                return;
+            }
+            
+            // Get product details from parameters or from the card
+            if (!productName || !productImage) {
+                productName = productName || card.querySelector('h3').textContent;
+                productImage = productImage || card.querySelector('img').src;
+            }
+            
+            try {
+                // Use the new wishlist manager
+                if (window.wishlistManager) {
+                    const result = await wishlistManager.toggleWishlistItem(actualProductId, productName, productImage);
+                    if (result.success) {
+                        showNotification(result.message, 'success');
+                    } else {
+                        throw new Error(result.message);
+                    }
+                } else {
+                    throw new Error('Wishlist manager not available');
+                }
+            } catch (error) {
+                console.error('Wishlist operation failed:', error);
+                showNotification('Wishlist operation failed', 'error');
+            }
+        }
+
+        // Sync wishlist state on page load (now handled by wishlist manager)
+        async function syncWishlistState() {
+            if (window.wishlistManager) {
+                await window.wishlistManager.loadWishlistFromAPI();
+                window.wishlistManager.updateWishlistDisplay();
+            }
+        }
+
+        // Cart functionality
+        async function addToCart(ringId, productName = null, productImage = null, productPrice = null) {
+            const btn = event.target.closest('.cart-btn');
+            const originalHTML = btn.innerHTML;
+            
+            // Ensure cart manager is available
+            if (!window.cartManager) {
+                console.error('Cart manager not available');
+                showNotification('Cart not available. Please refresh the page.', 'error');
+                return;
+            }
+            
+            // Get product details from parameters or from the card
+            if (!productName || !productImage || !productPrice) {
+                const card = btn.closest('.ring-card');
+                productName = productName || card.querySelector('h3').textContent;
+                productImage = productImage || card.querySelector('img').src;
+                const priceText = productPrice || card.querySelector('.ring-price').textContent;
+                productPrice = productPrice || parseFloat(priceText.replace(/[₹,]/g, ''));
+            }
+            
+            try {
+                // Visual feedback
+                btn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Adding...';
+                btn.disabled = true;
+                
+                // Add to cart using cart manager
+                await window.cartManager.addToCart(ringId, productName, productImage, productPrice, 'rings');
+                
+                // Success feedback
+                btn.innerHTML = '<i class="fas fa-check"></i> Added!';
+                btn.style.background = '#27ae60';
+                btn.style.color = 'white';
+                
+                showNotification('Added to cart!', 'success');
+                
+                // Reset button after 2 seconds
+                setTimeout(() => {
+                    btn.innerHTML = originalHTML;
+                    btn.style.background = '';
+                    btn.style.color = '';
+                    btn.disabled = false;
+                }, 2000);
+                
+                // Update cart count
+                updateCartCount();
+                
+            } catch (error) {
+                console.error('Cart operation failed:', error);
+                
+                // Error feedback
+                btn.innerHTML = '<i class="fas fa-times"></i> Failed';
+                btn.style.background = '#dc3545';
+                btn.style.color = 'white';
+                
+                showNotification('Failed to add to cart', 'error');
+                
+                // Reset button after 2 seconds
+                setTimeout(() => {
+                    btn.innerHTML = originalHTML;
+                    btn.style.background = '';
+                    btn.style.color = '';
+                    btn.disabled = false;
+                }, 2000);
+            }
+        }
+
+        // Quick view functionality
+        function quickView(ringId) {
+            showNotification('Quick view feature coming soon!', 'info');
+        }
+
+        // Notification system
+        function showNotification(message, type = 'info') {
+            const notification = document.createElement('div');
+            notification.className = `notification ${type}`;
+            notification.innerHTML = `
+                <i class="fas fa-${type === 'success' ? 'check-circle' : 'info-circle'}"></i>
+                <span>${message}</span>
+            `;
+            
+            document.body.appendChild(notification);
+            
+            setTimeout(() => {
+                notification.classList.add('show');
+            }, 100);
+            
+            setTimeout(() => {
+                notification.classList.remove('show');
+                setTimeout(() => {
+                    document.body.removeChild(notification);
+                }, 300);
+            }, 3000);
+        }
+
+        // Smooth scroll for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Update cart count
+        function updateCartCount() {
+            if (window.cartManager) {
+                const cartCount = window.cartManager.getCartCount();
+                const cartIcon = document.querySelector('.nav-icon[title="Cart"]');
+                if (cartIcon) {
+                    const existingBadge = cartIcon.querySelector('.cart-badge');
+                    if (existingBadge) {
+                        existingBadge.remove();
+                    }
+                    
+                    if (cartCount > 0) {
+                        const badge = document.createElement('span');
+                        badge.className = 'cart-badge';
+                        badge.textContent = cartCount;
+                        cartIcon.appendChild(badge);
+                    }
+                }
+            }
+        }
+
+        // Product ID mapping (ring IDs to actual MongoDB product IDs)
+        const productIdMapping = {
+            'ring1': '68c91ca3f5d97030cd2b506a', // Elegant Silver Solitaire Ring
+            'ring2': '68c91ca3f5d97030cd2b506c', // Classic Wedding Band
+            'ring3': '68c91ca3f5d97030cd2b506e', // Modern Fashion Ring
+            'ring4': '68c91ca3f5d97030cd2b5070', // Vintage Style Ring
+            'ring5': '68c91ca3f5d97030cd2b5072', // Antique Style Ring
+            'ring6': '68c91ca3f5d97030cd2b5074', // Minimalist Band
+            'ring7': '68c91ca3f5d97030cd2b5076', // Eternity Band (placeholder)
+            'ring8': '68c91ca3f5d97030cd2b5078'  // Halo Diamond Ring (placeholder)
+        };
+
+        // Clear all old data function
+        function clearAllOldData() {
+            // Clear all possible localStorage keys for wishlist and cart
+            localStorage.removeItem('soulspark_wishlist_guest');
+            localStorage.removeItem('soulspark_cart_guest');
+            
+            // Clear user-specific data for all possible user IDs
+            const keys = Object.keys(localStorage);
+            keys.forEach(key => {
+                if (key.startsWith('soulspark_wishlist_') || key.startsWith('soulspark_cart_')) {
+                    localStorage.removeItem(key);
+                }
+            });
+            
+            console.log('All old wishlist and cart data cleared');
+        }
+
+        // Initialize page
+        document.addEventListener('DOMContentLoaded', function() {
+            // Clear old data on page load (for testing)
+            clearAllOldData();
+            
+            // Initialize product manager
+            window.productManager = new ProductManager();
+            
+            // Wait for managers to be initialized
+            setTimeout(async () => {
+                // Initialize cart manager
+                if (window.cartManager) {
+                    await window.cartManager.init();
+                    updateCartCount();
+                }
+                
+                // Initialize wishlist manager
+                if (window.wishlistManager) {
+                    await window.wishlistManager.init();
+                    window.wishlistManager.updateWishlistDisplay();
+                }
+                
+                console.log('All managers initialized');
+            }, 500);
+            
+            animateRingCards();
+            
+            // Add manual sync button for testing
+            const syncButton = document.createElement('button');
+            syncButton.textContent = 'Sync Wishlist';
+            syncButton.style.cssText = 'position: fixed; top: 10px; right: 10px; z-index: 1000; background: #e74c3c; color: white; border: none; padding: 10px; border-radius: 5px; cursor: pointer;';
+            syncButton.onclick = async () => {
+                console.log('Manual wishlist sync triggered');
+                console.log('Wishlist manager exists:', !!window.wishlistManager);
+                console.log('Auth manager exists:', !!window.authManager);
+                console.log('User authenticated:', window.authManager ? window.authManager.isAuthenticated() : false);
+                
+                if (window.wishlistManager) {
+                    await window.wishlistManager.loadWishlistFromAPI();
+                    window.wishlistManager.updateWishlistDisplay();
+                    console.log('Wishlist after sync:', window.wishlistManager.wishlist);
+                } else {
+                    console.error('Wishlist manager not available');
+                }
+            };
+            document.body.appendChild(syncButton);
+        });
+
+        // Animate ring cards on load
+        function animateRingCards() {
+            const ringCards = document.querySelectorAll('.ring-card');
+            ringCards.forEach((card, index) => {
+                setTimeout(() => {
+                    card.classList.add('animate');
+                }, index * 100);
+            });
+        }
+
+    </script>
+</body>
+</html>
